@@ -1,14 +1,14 @@
 # Input Diagnostics Pro
 
-When a key repeats or a mouse double-clicks on its own, open Input Diagnostics Pro and try to reproduce it. You can watch the keyboard and mouse light up, then inspect the events with scan codes and timing. Adjust the thresholds for chatter or unintended double-clicks to match the device you are testing.
+Input Diagnostics Pro helps you reproduce a key that fires twice, a mouse button that double-clicks on one press, or a wheel that reports movement you didn't expect. The keyboard and mouse views show what Windows received. The event log shows each press and release with its timing. The status bar shows the latest key's scan code.
 
-Download [Input Diagnostics Pro for Windows](https://github.com/Kanso-Soft/Input-Diagnostics-Pro/releases/latest).
+[Download Input Diagnostics Pro for Windows](https://github.com/Kanso-Soft/Input-Diagnostics-Pro/releases/latest).
 
-![Input Diagnostics Pro showing keyboard and mouse activity and the event log](docs/screenshots/overview.png)
+![Input Diagnostics Pro showing keyboard and mouse activity alongside the event log](docs/screenshots/overview.png)
 
-*English frontend preview with local test input.*
+Set separate thresholds for keyboard chatter and mouse double-clicks. A quick repeat gets flagged in the log, which you can export as CSV. The keyboard view lets you check modifiers, arrows, the numpad and combinations of keys. The mouse view covers the side buttons and both scroll directions.
 
-Capture starts in the active window. Global capture is optional and its setting is saved between launches. On a shared computer, leave it off unless you are testing the attached hardware.
+Start with the tester in focus. Enable global capture when the problem only shows up in a game or another app. For timing checks, the keyboard and mouse hold test measures the interval between press and release. An example input trace appears in the screenshot.
 
 ## Build on Windows
 
