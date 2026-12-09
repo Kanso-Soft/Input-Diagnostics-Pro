@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Clean Vector Base Squircle -->
+  <rect x="16" y="16" width="480" height="480" rx="110" fill="#0f172a" />
+
+  <!-- Scale the entire keycap up by exactly 15% (scale=1.15) from the center -->
+  <g transform="translate(256, 256) scale(1.23) translate(-256, -256)">
+    
+    <!-- Hard flat shadow for the keycap -->
+    <rect x="96" y="126" width="320" height="320" rx="60" fill="#020617" opacity="0.6" />
+
+    <!-- Keycap Bottom Rim (Creates the 3D depth) -->
+    <rect x="96" y="96" width="320" height="330" rx="60" fill="#1e293b" />
+    
+    <!-- Keycap Top Face -->
+    <rect x="116" y="106" width="280" height="280" rx="48" fill="#2a364f" />
+    
+    <!-- Inner Highlight (Flat vector style) -->
+    <path d="M 164 106 L 348 106 C 374.5 106 396 127.5 396 154 L 396 170 C 396 143.5 374.5 122 348 122 L 164 122 C 137.5 122 116 143.5 116 170 L 116 154 C 116 127.5 137.5 106 164 106 Z" fill="#475569" opacity="0.5" />
+
+    <!-- Abstract Vector Diagnostic Wave (No letter, just pure tech) -->
+    <g transform="translate(130, 246)">
+      <!-- Cyan Wave -->
+      <path d="M 30 0 L 90 0 L 120 -80 L 160 80 L 190 0 L 230 0" 
+            fill="none" stroke="#22d3ee" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" />
+      <!-- Violet Overlay / Accent -->
+      <path d="M 30 0 L 90 0 L 120 -80" 
+            fill="none" stroke="#a855f7" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Diagnostic Dots (Grid points) -->
+    <circle cx="160" cy="150" r="10" fill="#22d3ee" />
+    <circle cx="352" cy="150" r="10" fill="#475569" />
+    <circle cx="160" cy="342" r="10" fill="#475569" />
+    <circle cx="352" cy="342" r="10" fill="#22d3ee" />
+    
+  </g>
+</svg>

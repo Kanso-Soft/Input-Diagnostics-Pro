@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+:root {
+  /* Pure Matte Luma System 2026: Zero Neon Bloom, Zero Glare Flares */
+  --bg-canvas: #080b12;
+  --bg-surface: #0e1424;
+  --bg-surface-elevated: #141b2f;
+  --bg-surface-active: #1a233d;
+  
+  --border-input: #283552;
+  --border-input-focus: #06b6d4;
+  
+  --accent-cyan: #06b6d4;
+  --accent-violet: #8b5cf6;
+  --accent-emerald: #10b981;
+  --accent-rose: #f43f5e;
+  --accent-amber: #f59e0b;
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+}
+
+html, body {
+  font-size: 16px;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  user-select: none;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", Inter, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Tabular numbers on all metrics, counters & timers ─────── */
+.tabular-nums, [data-tabular="true"], .font-mono {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* ── Pure Matte Luma Cards (border: none, zero bloom) ─────── */
+.luma-card {
+  background-color: var(--bg-surface);
+  border: none !important;
+  border-radius: 12px;
+  box-shadow: none !important;
+  transition: background-color 0.15s ease-out;
+}
+
+.luma-card-elevated {
+  background-color: var(--bg-surface-elevated);
+  border: none !important;
+  border-radius: 10px;
+  box-shadow: none !important;
+  transition: background-color 0.15s ease-out;
+}
+
+.luma-card-hover:hover {
+  background-color: var(--bg-surface-active);
+}
+
+/* ── Form Inputs Retain Boundaries ────────────────────────── */
+input, select, textarea {
+  border: 1px solid var(--border-input);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--border-input-focus);
+  box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.35);
+}
+
+/* ── Scrollbars ───────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(8, 11, 18, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 182, 212, 0.45);
+}
+
+/* ── Precision Mechanical Keycaps (Clean Matte, Zero Neon Halos) ── */
+.key-base {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 6px;
+  border: none !important;
+  transition: background-color 0.08s ease-out, transform 0.06s ease-out, color 0.08s ease-out;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: default;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  position: relative;
+  box-shadow: none !important;
+}
+
+.key-untested {
+  background-color: #141b2c;
+  color: #94a3b8;
+}
+.key-untested:hover {
+  background-color: #1a2339;
+  color: #cbd5e1;
+}
+
+.key-tested {
+  background-color: #0c2534;
+  color: #38bdf8;
+  box-shadow: none !important;
+}
+
+.key-pressed {
+  background: #0284c7 !important;
+  color: #ffffff !important;
+  transform: translateY(2px) scale(0.98);
+  box-shadow: none !important;
+}
+
+.key-chatter-pressed {
+  background: #e11d48 !important;
+  color: #ffffff !important;
+  transform: translateY(2px) scale(0.98);
+  box-shadow: none !important;
+}
+
+.key-chatter {
+  background-color: #4c111e !important;
+  color: #fda4af !important;
+  box-shadow: none !important;
+}
+
+.key-holding {
+  background: #7c3aed !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.key-held-past {
+  background-color: #261947 !important;
+  color: #c4b5fd !important;
+  box-shadow: none !important;
+}
+
+.key-chatter-holding,
+.mouse-chatter-holding {
+  background: linear-gradient(135deg, #e11d48 0%, #7c3aed 100%) !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.key-chatter-held-past,
+.mouse-chatter-held-past {
+  background: linear-gradient(135deg, #3f1524 0%, #281744 100%) !important;
+  color: #f1f5f9 !important;
+  box-shadow: none !important;
+}
+
+/* ── Hardware LED Lock Indicators (Clean, Zero Bloom Flare) ── */
+.hud-led {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border: none !important;
+  background-color: #12182b;
+  color: #64748b;
+  transition: all 0.15s ease-out;
+  box-shadow: none !important;
+}
+
+.hud-led .led-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background-color: #334155;
+  transition: all 0.15s ease-out;
+  box-shadow: none !important;
+}
+
+.hud-led.active {
+  background-color: #0c2534;
+  color: #38bdf8;
+  box-shadow: none !important;
+}
+
+.hud-led.active .led-dot {
+  background-color: #38bdf8;
+  box-shadow: none !important;
+}
