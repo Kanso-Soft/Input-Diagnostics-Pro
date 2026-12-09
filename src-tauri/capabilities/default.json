@@ -1,0 +1,27 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "opener:default",
+    "core:event:default",
+    "store:default",
+    "allow-set-global-capture",
+    {
+      "identifier": "core:event:allow-listen",
+      "allow": [
+        {
+          "event": "*"
+        }
+      ]
+    },
+    "dialog:default",
+    "fs:default",
+    "fs:allow-read-text-file",
+    "fs:allow-write-text-file"
+  ]
+}
